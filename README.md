@@ -8,6 +8,8 @@
 
 **👤 作者 [雨哥](AUTHOR.md) · 13 年海外销售从业经验**
 
+雨哥也做[企业海外销售团队的 Agent 内训和陪跑，以及线下实战训练营](AUTHOR.md#雨哥现在做什么)。
+
 适用于客户拜访 · 代理商尽调 · 竞品分析 · 新市场进入 · 战略规划 · 求职面试 等多种场景。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
